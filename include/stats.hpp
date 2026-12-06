@@ -15,6 +15,8 @@ namespace Arx{
         std::size_t most_used_bytes=0;
         //allocation requests
         std::size_t allocation_count=0;
+        //chunks currently
+        std::size_t chunk_allocations=0;
         //chunks
         std::size_t chunk_allocations=0;
 
