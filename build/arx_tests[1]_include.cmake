@@ -1,0 +1,5 @@
+if(EXISTS "/home/sankalp-kar/Arx/build/arx_tests[1]_tests.cmake")
+  include("/home/sankalp-kar/Arx/build/arx_tests[1]_tests.cmake")
+else()
+  add_test(arx_tests_NOT_BUILT arx_tests_NOT_BUILT)
+endif()
