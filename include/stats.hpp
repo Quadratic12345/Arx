@@ -16,7 +16,7 @@ namespace Arx{
         //allocation requests
         std::size_t allocation_count=0;
         //chunks currently
-        std::size_t chunk_allocations=0;
+        std::size_t chunk_count=0;
         //chunks
         std::size_t chunk_allocations=0;
 
