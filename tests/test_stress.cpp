@@ -32,6 +32,7 @@ TEST(StressTest,AllocationsDoNotOverlap){
             }
         }
     }
+}
     TEST(StressTest,MemoryCanBeReusedAfterReset){
         Arena arena;
         for(int i=0;i<1000;++i){

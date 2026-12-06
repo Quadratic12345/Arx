@@ -4,7 +4,7 @@ using namespace Arx;
 TEST(ArenaTest,AllocatesMemory){
     Arena arena;
     void* ptr=arena.allocate(100);
-    ASSET_NE(ptr,nullptr);
+    ASSERT_NE(ptr,nullptr);
 }
 TEST(ArenaTest,AllocatesMultipleBlocks){
     Arena arena;
