@@ -8,13 +8,13 @@
 namespace Arx{
    class Chunk{
        public:
-           explicit Chunk(std::size_t, capacity);
+           explicit Chunk(std::size_t,std::size_t capacity);
            ~Chunk()=default;
 
            Chunk(const Chunk&)=delete;
            Chunk& operator=(const Chunk&)=delete;
 
-           void allocate(std::size_t size, std::size_t alignment);
+           void* allocate(std::size_t size, std::size_t alignment);
 
            void reset() noexcept;
            std::size_t used() const noexcept;

@@ -2,9 +2,11 @@
 #include<cstdint>
 #include<limits>
 #include<stdexcept>
+#include<cstddef>
+#include<memory>
 
 namespace Arx{
-    Chunk::Chunk(std::size_t,capacity):memory_(std::make_unique<std::bytep[]>(capacity)),capacity_(capacity){
+    Chunk::Chunk(std::size_t,std::size_t capacity):memory_(std::make_unique<std::byte[]>(capacity)),capacity_(capacity){
         if(capacity==0)
             throw std::invalid_argument("chunk capactiy cannot be zero");
     }
@@ -40,6 +42,6 @@ namespace Arx{
         return capacity_;
     }
     std::size_t Chunk::remaining() const noexcept{
-        return capacity_ - offset;
+        return capacity_ - offset_;
     }
 }

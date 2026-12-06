@@ -1,5 +1,5 @@
 #include<arena.hpp>
-#include<Algorithm>
+#include<algorithm>
 #include<stdexcept>
 
 namespace Arx{
