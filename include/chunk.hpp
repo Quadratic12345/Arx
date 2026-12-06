@@ -1,11 +1,12 @@
+
+
 #pragma once
+
 #include <cstddef>
-#include<memory>
+#include <memory>
 
+namespace Arx {
 
-// the chunk is responsible for acquiring a block of memory
-// it remembers hwo much memory it owns how much memory can be consumed
-namespace Arx{
     class Chunk {
     private:
         std::unique_ptr<std::byte[]> memory_;
@@ -19,8 +20,11 @@ namespace Arx{
 
         void reset() noexcept;
 
+        bool rewind(std::size_t offset) noexcept;
+
         std::size_t used() const noexcept;
         std::size_t capacity() const noexcept;
         std::size_t remaining() const noexcept;
     };
+
 }
