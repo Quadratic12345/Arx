@@ -6,23 +6,21 @@
 // the chunk is responsible for acquiring a block of memory
 // it remembers hwo much memory it owns how much memory can be consumed
 namespace Arx{
-   class Chunk{
-       public:
-           explicit Chunk(std::size_t,std::size_t capacity);
-           ~Chunk()=default;
+    class Chunk {
+    private:
+        std::unique_ptr<std::byte[]> memory_;
+        std::size_t capacity_;
+        std::size_t offset_ = 0;
 
-           Chunk(const Chunk&)=delete;
-           Chunk& operator=(const Chunk&)=delete;
+    public:
+        explicit Chunk(std::size_t capacity);
 
-           void* allocate(std::size_t size, std::size_t alignment);
+        void* allocate(std::size_t size, std::size_t alignment);
 
-           void reset() noexcept;
-           std::size_t used() const noexcept;
-           std::size_t capacity() const noexcept;
-           std::size_t remaining() const noexcept;
-       private:
-           std::unique_ptr<std::byte[]> memory_;
-           std::size_t capacity_;
-           std::size_t offset_=0;
-   };
+        void reset() noexcept;
+
+        std::size_t used() const noexcept;
+        std::size_t capacity() const noexcept;
+        std::size_t remaining() const noexcept;
+    };
 }
