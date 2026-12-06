@@ -1,2 +1,0 @@
-/usr/bin/ar qc libarx.a CMakeFiles/arx.dir/src/arena.cpp.o CMakeFiles/arx.dir/src/chunk.cpp.o
-/usr/bin/ranlib libarx.a
