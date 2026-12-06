@@ -1,6 +1,6 @@
 #include<gtest/gtest.h>
-#include "Arx/arena.hpp"
-#include "Arx/checkpoint.hpp"
+#include "arena.hpp"
+#include "checkpoint.hpp"
 using namespace Arx;
 TEST(CheckpointTest,RewindsToSavedPosition){
     Arena arena;

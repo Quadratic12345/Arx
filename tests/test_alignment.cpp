@@ -1,6 +1,6 @@
 #include<gtest/gtest.h>
 #include<cstdint>
-#include "Arx/arena.hpp"
+#include "arena.hpp"
 using namespace Arx;
 TEST(AlignmentTest,AlignsToEightBytes){
     Arena arena;
