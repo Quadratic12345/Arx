@@ -9,7 +9,7 @@ namespace Arx{
         add_chunk(chunk_size);
     }
     Chunk& Arena::add_chunk(std::size_t minimum_capacity){
-        const std::size_t capacity=std::max(chunk_size_t,minimum_capacity);
+        const std::size_t capacity=std::max(chunk_size_,minimum_capacity);
         chunks_.push_back(std::make_unique<Chunk>(capacity));
         return *chunks_.back();
     }
