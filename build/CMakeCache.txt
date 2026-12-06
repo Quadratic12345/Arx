@@ -18,7 +18,7 @@
 ARX_BINARY_DIR:STATIC=/home/sankalp-kar/Arx/build
 
 //Build benchmarks
-ARX_BUILD_BENCHMARKS:BOOL=ON
+ARX_BUILD_BENCHMARKS:BOOL=OFF
 
 //Build tests
 ARX_BUILD_TESTS:BOOL=ON

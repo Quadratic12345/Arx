@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/arx_tests.dir/tests/test_arena.cpp.o CMakeFiles/arx_tests.dir/tests/test_alignment.cpp.o CMakeFiles/arx_tests.dir/tests/test_checkpoint.cpp.o CMakeFiles/arx_tests.dir/tests/test_stress.cpp.o -o arx_tests  libarx.a lib/libgtest_main.a lib/libgtest.a 
