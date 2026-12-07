@@ -56,6 +56,7 @@ if(ARX_BUILD_TESTS)
         tests/test_alignment.cpp
         tests/test_checkpoint.cpp
         tests/test_stress.cpp
+        tests/test_destructor.cpp
     )
 
     target_link_libraries(arx_tests
