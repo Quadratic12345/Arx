@@ -80,5 +80,12 @@ if(ARX_BUILD_BENCHMARKS)
     target_link_libraries(arx_benchmark
         PRIVATE arx
     )
+option(ARX_BUILD_EXAMPLES "Build examples" ON)
 
+if(ARX_BUILD_EXAMPLES)
+    add_executable(arx_demo
+        examples/basic_allocation.cpp
+    )
+
+    target_link_libraries(arx_demo PRIVATE arx)
 endif()
