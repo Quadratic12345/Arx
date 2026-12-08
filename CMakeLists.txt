@@ -1,6 +1,7 @@
 
 
 
+
 cmake_minimum_required(VERSION 3.16)
 
 project(ARX
@@ -16,6 +17,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 # Build options
 option(ARX_BUILD_TESTS "Build tests" ON)
 option(ARX_BUILD_BENCHMARKS "Build benchmarks" ON)
+option(ARX_BUILD_EXAMPLES "Build examples" ON)
 
 # Library
 add_library(arx
@@ -80,12 +82,16 @@ if(ARX_BUILD_BENCHMARKS)
     target_link_libraries(arx_benchmark
         PRIVATE arx
     )
-option(ARX_BUILD_EXAMPLES "Build examples" ON)
 
+endif()
 if(ARX_BUILD_EXAMPLES)
+
     add_executable(arx_demo
         examples/basic_allocation.cpp
     )
 
-    target_link_libraries(arx_demo PRIVATE arx)
+    target_link_libraries(arx_demo
+        PRIVATE arx
+    )
+
 endif()
